@@ -329,3 +329,18 @@
   </script>
 </body>
 </html>
+<div class="row">
+      <div class="card">
+        <div id="status">正在准备加载模型...</div>
+        <div id="stats">单指旋转 · 双指缩放｜支持检视与靶场试玩</div>
+      </div>
+      <div class="card" id="scoreBox" style="display:none;font-weight:700;color:#fbbf24;">
+        得分：<span id="scoreVal">0</span>
+      </div>
+      <div class="card" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+        <button id="reloadBtn" class="btn sec" type="button">重载仓库模型</button>
+        <label class="btn" for="glbInput">本地选 .glb</label>
+        <input id="glbInput" type="file" accept=".glb,.gltf" style="display:none;" />
+        <button id="modeBtn" class="btn sec" type="button">切到靶场</button>
+      </div>
+    </div>
